@@ -1,0 +1,469 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    background:
+        radial-gradient(ellipse at top, #102d5c 0%, transparent 50%),
+        radial-gradient(ellipse at bottom, #071b3c 0%, #030712 70%);
+    padding: 30px 15px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.header {
+    text-align: center;
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(32px, 6vw, 55px);
+    font-weight: 800;
+    letter-spacing: 5px;
+    color: #ffffff;
+    text-shadow: 0 0 15px #00aaff;
+}
+
+.logo span {
+    color: #00d9ff;
+}
+
+.tagline {
+    color: #8ab7dc;
+    letter-spacing: 5px;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+.reset-btn {
+    margin-top: 20px;
+    padding: 10px 22px;
+    border: 1px solid #00cfff;
+    border-radius: 6px;
+    background: transparent;
+    color: #00d9ff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reset-btn:hover {
+    background: #00cfff;
+    color: #03101e;
+    box-shadow: 0 0 20px #00cfff;
+}
+
+.scoreboard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.score-card {
+    flex: 1;
+    max-width: 300px;
+    padding: 22px;
+    text-align: center;
+    background: rgba(10, 35, 70, 0.75);
+    border: 1px solid #0878bd;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 153, 255, 0.12);
+}
+
+.robot-card {
+    border-color: #a044ff;
+    box-shadow: 0 0 20px rgba(160, 68, 255, 0.12);
+}
+
+.player-icon {
+    font-size: 30px;
+}
+
+.score-card h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 15px;
+    margin-top: 10px;
+    color: #55d9ff;
+}
+
+.robot-card h2 {
+    color: #c28aff;
+}
+
+.score {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 48px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+.status {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #8caac7;
+}
+
+.versus {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+    color: #00d9ff;
+    text-shadow: 0 0 15px #00d9ff;
+}
+
+.battle-arena {
+    padding: 25px;
+    border: 1px solid #0878bd;
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(10, 36, 72, 0.9), rgba(7, 14, 35, 0.95));
+    box-shadow: 0 0 30px rgba(0, 174, 255, 0.12);
+}
+
+.arena-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    color: #00d9ff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
+.fighters {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 15px;
+    margin: 35px 0;
+}
+
+.fighter {
+    flex: 1;
+    text-align: center;
+}
+
+.hand-container {
+    width: 145px;
+    height: 145px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #078bd0;
+    border-radius: 50%;
+    background: radial-gradient(circle, #123b69, #06152e);
+    box-shadow: 0 0 25px rgba(0, 174, 255, 0.25);
+}
+
+.hand {
+    font-size: 75px;
+    display: inline-block;
+    filter: drop-shadow(0 0 12px rgba(0, 217, 255, 0.5));
+}
+
+.fighter h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    color: #00d9ff;
+    margin-top: 15px;
+}
+
+.fighter p {
+    font-size: 12px;
+    color: #9db9d5;
+    margin-top: 6px;
+    text-transform: capitalize;
+}
+
+.countdown {
+    min-width: 75px;
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    color: #00e5ff;
+    text-shadow: 0 0 15px #00d9ff;
+}
+
+.result-panel {
+    text-align: center;
+    padding: 20px 10px;
+    border-top: 1px solid rgba(0, 174, 255, 0.25);
+    background: rgba(0, 130, 200, 0.08);
+    border-radius: 10px;
+}
+
+.result-panel h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(17px, 3vw, 23px);
+    color: #00e5ff;
+    text-shadow: 0 0 12px rgba(0, 217, 255, 0.5);
+}
+
+.result-panel p {
+    color: #a4bfd9;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.choice-section {
+    text-align: center;
+    margin: 35px 0;
+}
+
+.choice-section h2,
+.history-section h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: #00d9ff;
+}
+
+.choice-section > p {
+    color: #8caac7;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.choice-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.choice-btn {
+    width: 150px;
+    padding: 18px 10px;
+    border: 1px solid #087fc5;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #102d55, #07152e);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.choice-btn span {
+    display: block;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.choice-btn strong {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.choice-btn:hover:not(:disabled) {
+    transform: translateY(-7px);
+    border-color: #00e5ff;
+    box-shadow: 0 0 22px rgba(0, 217, 255, 0.4);
+    background: #103e69;
+}
+
+.choice-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.stats-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    padding: 20px 10px;
+    text-align: center;
+    border: 1px solid #174d7c;
+    border-radius: 12px;
+    background: rgba(9, 31, 60, 0.8);
+}
+
+.stat-card span {
+    font-size: 25px;
+}
+
+.stat-card p {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #8caac7;
+    margin: 8px 0;
+}
+
+.stat-card h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 24px;
+    color: #00d9ff;
+}
+
+.history-section {
+    padding: 22px;
+    border: 1px solid #174d7c;
+    border-radius: 12px;
+    background: rgba(9, 31, 60, 0.8);
+}
+
+.history-section h2 {
+    margin-bottom: 15px;
+}
+
+#historyList {
+    list-style: none;
+}
+
+#historyList li {
+    padding: 12px;
+    margin-top: 8px;
+    border-left: 3px solid #00cfff;
+    border-radius: 4px;
+    background: rgba(0, 145, 220, 0.08);
+    color: #b5cce3;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #56748f;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.shaking {
+    animation: shake 0.3s infinite alternate;
+}
+
+.revealing {
+    animation: reveal 0.45s ease;
+}
+
+@keyframes shake {
+    from {
+        transform: rotate(-15deg) translateY(-5px);
+    }
+    to {
+        transform: rotate(15deg) translateY(5px);
+    }
+}
+
+@keyframes reveal {
+    0% {
+        transform: scale(0.5);
+        opacity: 0.3;
+    }
+    70% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .scoreboard {
+        gap: 10px;
+    }
+
+    .score-card {
+        padding: 15px 8px;
+    }
+
+    .score {
+        font-size: 35px;
+    }
+
+    .status {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .versus {
+        font-size: 16px;
+    }
+
+    .battle-arena {
+        padding: 18px 10px;
+    }
+
+    .hand-container {
+        width: 100px;
+        height: 100px;
+    }
+
+    .hand {
+        font-size: 55px;
+    }
+
+    .countdown {
+        min-width: 55px;
+        font-size: 16px;
+    }
+
+    .choice-buttons {
+        gap: 8px;
+    }
+
+    .choice-btn {
+        width: 33.33%;
+        padding: 15px 5px;
+    }
+
+    .choice-btn span {
+        font-size: 32px;
+    }
+
+    .choice-btn strong {
+        font-size: 9px;
+    }
+
+    .stats-section {
+        gap: 7px;
+    }
+
+    .stat-card {
+        padding: 15px 5px;
+    }
+
+    .stat-card p {
+        font-size: 8px;
+    }
+
+    .stat-card h2 {
+        font-size: 18px;
+    }
+
+    .fighters {
+        gap: 5px;
+    }
+
+    .fighter p {
+        font-size: 10px;
+    }
+}

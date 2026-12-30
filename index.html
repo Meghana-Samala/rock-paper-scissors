@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON CLASH | Cyber Battle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+
+        <header class="header">
+            <div class="logo">NEON<span>CLASH</span></div>
+            <p class="tagline">THE ULTIMATE CYBER BATTLE</p>
+            <button id="resetBtn" class="reset-btn">↻ RESET GAME</button>
+        </header>
+
+        <section class="scoreboard">
+            <div class="score-card player-card">
+                <span class="player-icon">👤</span>
+                <h2>PLAYER</h2>
+                <p id="playerScore" class="score">0</p>
+                <span class="status">HUMAN CHALLENGER</span>
+            </div>
+
+            <div class="versus">VS</div>
+
+            <div class="score-card robot-card">
+                <span class="player-icon">🤖</span>
+                <h2>CYBER BOT</h2>
+                <p id="computerScore" class="score">0</p>
+                <span class="status">AI OPPONENT</span>
+            </div>
+        </section>
+
+        <section class="battle-arena">
+
+            <div class="arena-heading">
+                <span>⚡</span>
+                <h2>BATTLE ARENA</h2>
+                <span>⚡</span>
+            </div>
+
+            <div class="fighters">
+
+                <div class="fighter">
+                    <div class="hand-container">
+                        <div id="playerHand" class="hand">✊</div>
+                    </div>
+                    <h3>YOU</h3>
+                    <p id="playerMove">Ready to fight!</p>
+                </div>
+
+                <div id="countdown" class="countdown">READY?</div>
+
+                <div class="fighter">
+                    <div class="hand-container">
+                        <div id="computerHand" class="hand">✊</div>
+                    </div>
+                    <h3>ROBOT</h3>
+                    <p id="computerMove">Waiting...</p>
+                </div>
+
+            </div>
+
+            <div class="result-panel">
+                <h2 id="result">MAKE YOUR MOVE!</h2>
+                <p id="resultMessage">Choose your weapon and challenge the robot.</p>
+            </div>
+
+        </section>
+
+        <section class="choice-section">
+            <h2>CHOOSE YOUR WEAPON</h2>
+            <p>Make your move to start the battle</p>
+
+            <div class="choice-buttons">
+                <button class="choice-btn" data-choice="rock">
+                    <span>✊</span>
+                    <strong>ROCK</strong>
+                </button>
+
+                <button class="choice-btn" data-choice="paper">
+                    <span>✋</span>
+                    <strong>PAPER</strong>
+                </button>
+
+                <button class="choice-btn" data-choice="scissors">
+                    <span>✌️</span>
+                    <strong>SCISSORS</strong>
+                </button>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="stat-card">
+                <span>🎮</span>
+                <p>TOTAL ROUNDS</p>
+                <h2 id="totalRounds">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>🏆</span>
+                <p>WIN RATE</p>
+                <h2 id="winRate">0%</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>🔥</span>
+                <p>WIN STREAK</p>
+                <h2 id="streak">0</h2>
+            </div>
+        </section>
+
+        <section class="history-section">
+            <h2>⚡ BATTLE HISTORY</h2>
+            <ul id="historyList">
+                <li>No battles yet. Start playing!</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>NEON CLASH © 2026 | POWERED BY JAVASCRIPT</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
